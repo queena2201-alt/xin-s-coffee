@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>城市中的防空洞：春綠時光咖啡館開幕報導</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #FAFAFA;
+            color: #4A4A4A;
+        }
+        
+        .theme-pink { color: #E5989B; } /* 柔和淺粉 */
+        .theme-green { color: #8FBC8F; } /* 柔和淺綠 */
+        .bg-theme-pink { background-color: #FFE4E1; }
+        .bg-theme-green { background-color: #F0F8F0; }
+        .border-theme-green { border-color: #8FBC8F; }
+
+        .image-container {
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+            border-radius: 1rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            transition: all 0.4s ease;
+        }
+
+        .image-container:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* SVG 翻轉動畫樣式 */
+        .menu-svg-container {
+            perspective: 1200px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card-inner {
+            width: 220px;
+            height: 330px;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+            cursor: pointer;
+        }
+
+        .menu-svg-container:hover .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .front, .back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        .back {
+            transform: rotateY(180deg);
+        }
+
+        .dropcap {
+            float: left;
+            font-size: 4rem;
+            line-height: 1;
+            padding-right: 0.5rem;
+            font-weight: bold;
+            color: #8FBC8F;
+        }
+    </style>
+</head>
+<body class="antialiased leading-relaxed">
+
+    <!-- Header Section -->
+    <header class="bg-theme-pink py-20 px-6 text-center shadow-sm relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full fill-white">
+                <circle cx="10" cy="10" r="15" />
+                <circle cx="90" cy="80" r="20" />
+            </svg>
+        </div>
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span class="theme-green font-bold tracking-[0.3em] text-sm uppercase mb-4 block">Special Feature / 新店誌</span>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-6 leading-tight">
+                不限時的溫柔，<br>
+                在<span class="theme-pink">粉與綠</span>之間找回專注的節奏
+            </h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto leading-loose font-light">
+                當「續杯九折」成為一種長期相伴的承諾，「春綠時光」為現代職人與學生打造了一個絕不被打擾的夢幻空間。
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-6 py-20">
+        
+        <!-- Deep Intro Article -->
+        <article class="max-w-4xl mx-auto text-lg mb-24 space-y-8">
+            <div class="mb-12">
+                <span class="dropcap">在</span>
+                <p class="pt-3">
+                    台北繁忙的巷弄轉角處，一抹獨特的淡雅氣息悄悄綻放。這不是一間追求快速翻桌率的現代快餐店，而是一個致力於「慢下來」的靜謐空間——「春綠時光咖啡館」。創辦人認為，咖啡廳不應只是買賣飲品的場所，更應該是城市中的「防空洞」，讓每一個疲憊的靈魂、每一位需要靈感的創意工作者，都能在這裡找到安放思緒的島嶼。
+                </p>
+            </div>
+            
+            <p>
+                走進店內，首先映入眼簾的是令人感到平靜的色調組合：如春天櫻花般的<strong>淺粉色</strong>大理石檯面，搭配著充滿生機、如同新芽綻放的<strong>淺綠色</strong>絲絨座椅。這種低飽和度的配色設計，是經過專業心理學考量的「無壓空間設計」，旨在降低視覺疲勞，讓大腦能更迅速地進入深度工作的「心流狀態」。
+            </p>
+            
+            <p>
+                不同於大多數精品咖啡廳對於座位的吝嗇，春綠時光在規劃之初就將「久坐需求」列為首位。全店座位皆配備了穩定且充裕的電力插孔，並根據光影流向設置了獨立的閱讀燈。創辦人笑著說：「我們不怕客人坐太久，只怕這裡的氛圍不夠讓他們產生靈感。」這種對「時間權益」的尊重，使咖啡廳在試營運期間就成為了自由工作者之間口耳相傳的秘密基地。
+            </p>
+        </article>
+
+        <!-- 3 Features Section with Images/SVG -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-24">
+            
+            <!-- Feature 1: 空間圖 -->
+            <div class="flex flex-col group">
+                <div class="image-container mb-8">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" alt="咖啡廳室內設計">
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 theme-green border-b border-gray-100 pb-2">視覺與嗅覺的洗禮</h3>
+                <p class="text-gray-600 text-base leading-relaxed">
+                    空間採用開放式動線規劃，確保每一處角落都能享受到自然光的洗禮。我們堅持每天清晨進行環境深度清潔，並在空氣中揉合了頂級耶加雪菲的豆香與輕微的茶樹精油氣息，讓呼吸本身就是一種紓壓。
+                </p>
+            </div>
+
+            <!-- Feature 2: 氛圍圖 -->
+            <div class="flex flex-col group">
+                <div class="image-container mb-8">
+                    <img src="https://images.unsplash.com/photo-1481833761820-0509d3217039?auto=format&fit=crop&q=80&w=800" alt="安靜工作區">
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 theme-pink border-b border-gray-100 pb-2">安靜，是最高級的裝潢</h3>
+                <p class="text-gray-600 text-base leading-relaxed">
+                    這裡是一座無聲的森林。我們與顧客達成默契，將交談聲控制在低分貝。全店鋪設了高性能吸音地毯與柔軟的布製家具，即使帶著筆記型電腦工作一整天，您也能感受到前所未有的專注與平靜。
+                </p>
+            </div>
+
+            <!-- Feature 3: 互動 SVG 菜單 -->
+            <div class="flex flex-col group">
+                <div class="mb-8 menu-svg-container">
+                    <!-- 嵌入您設計的 SVG 菜單 -->
+                    <div class="card-inner">
+                        <div class="front">
+                            <svg viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" class="w-full h-full shadow-xl rounded-2xl">
+                                <rect x="0" y="0" width="400" height="600" fill="#FFE4E1" rx="15" ry="15" />
+                                <text x="200" y="80" text-anchor="middle" font-size="32" font-weight="bold" fill="#8FBC8F">MENU</text>
+                                <path d="M50 120 L350 120" stroke="#8FBC8F" stroke-width="2" opacity="0.3" />
+                                <text x="50" y="180" font-size="28" font-weight="bold" fill="#8FBC8F">精品咖啡</text>
+                                <text x="70" y="240" font-size="22" fill="#8FBC8F">手沖美式</text>
+                                <text x="330" y="240" text-anchor="end" font-size="22" fill="#8FBC8F">$120</text>
+                                <text x="70" y="290" font-size="22" fill="#8FBC8F">燕麥奶拿鐵</text>
+                                <text x="330" y="290" text-anchor="end" font-size="22" fill="#8FBC8F">$150</text>
+                                <text x="70" y="340" font-size="22" fill="#8FBC8F">玫瑰卡布</text>
+                                <text x="330" y="340" text-anchor="end" font-size="22" fill="#8FBC8F">$160</text>
+                                <rect x="80" y="500" width="240" height="45" rx="22" fill="#8FBC8F" opacity="0.2" />
+                                <text x="200" y="530" text-anchor="middle" font-size="18" fill="#8FBC8F">滑動查看手作甜點</text>
+                            </svg>
+                        </div>
+                        <div class="back">
+                            <svg viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg" class="w-full h-full shadow-xl rounded-2xl">
+                                <rect x="0" y="0" width="400" height="600" fill="#8FBC8F" rx="15" ry="15" />
+                                <text x="200" y="80" text-anchor="middle" font-size="32" font-weight="bold" fill="#FFE4E1">DESSERT</text>
+                                <path d="M50 120 L350 120" stroke="#FFE4E1" stroke-width="2" opacity="0.3" />
+                                <text x="50" y="180" font-size="28" font-weight="bold" fill="#FFE4E1">每日限量</text>
+                                <text x="70" y="240" font-size="22" fill="#FFE4E1">草莓戚風</text>
+                                <text x="330" y="240" text-anchor="end" font-size="22" fill="#FFE4E1">$180</text>
+                                <text x="70" y="290" font-size="22" fill="#FFE4E1">伯爵茶起司</text>
+                                <text x="330" y="290" text-anchor="end" font-size="22" fill="#FFE4E1">$160</text>
+                                <text x="70" y="340" font-size="22" fill="#FFE4E1">抹茶生巧餅乾</text>
+                                <text x="330" y="340" text-anchor="end" font-size="22" fill="#FFE4E1">$90</text>
+                                <text x="200" y="500" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFE4E1">續杯再享 9 折優惠</text>
+                                <text x="200" y="540" text-anchor="middle" font-size="16" fill="#FFE4E1">我們支持每一份長時間的專注</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-4 theme-green border-b border-gray-100 pb-2">為專注而生的優惠</h3>
+                <p class="text-gray-600 text-base leading-relaxed">
+                    我們相信，靈感不該因為杯乾而中斷。春綠時光特別推出「續杯九折」長期計畫。只要您在店內停留，不論是需要第二杯咖啡提神，還是換一杯清新花茶，第二杯起皆享有九折優惠。
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Conclusion -->
+        <div class="max-w-4xl mx-auto space-y-10 text-lg">
+            <h3 class="text-3xl font-bold text-center mb-8">不只是咖啡廳，更是您的心靈棲所</h3>
+            <p>
+                「春綠時光」並不追求成為打卡熱點，而是希望成為每個人心中那個「不想被別人發現」的秘密基地。在這裡，沒有催促的腳步，沒有嘈雜的杯盤碰撞聲。只有如果您渴了，隨時可以續上的那一杯九折溫熱咖啡，以及您可以安放靈魂的一方天地。
+            </p>
+            <p>
+                這是一個為懂生活的你、為認真工作的你、為愛閱讀的你所準備的家。在這個被淺粉與淺綠包裹的溫暖空間裡，請盡情虛度時光，或是創造不凡。
+            </p>
+        </div>
+
+        <!-- Contact/Footer Info -->
+        <div class="mt-20 bg-theme-green border-l-8 border-theme-green p-10 rounded-r-2xl shadow-sm">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+                <div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-2">春綠時光咖啡館 Spring Green Cafe</h4>
+                    <p class="text-gray-600">不限時 / 提供插座 / 續杯九折 / 安靜友善</p>
+                </div>
+                <div class="mt-6 md:mt-0">
+                    <button class="bg-white theme-pink px-8 py-3 rounded-full font-bold shadow-md hover:shadow-lg transition-all">立即預約位置</button>
+                </div>
+            </div>
+            <p class="mt-6 font-medium theme-pink italic text-right">“ 讓時間流逝，在安靜中與自己相遇。”</p>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-12 text-sm text-gray-400 mt-8 border-t border-gray-100">
+        &copy; 2026 春綠時光咖啡館. All rights reserved. <br>
+        空間設計與文案策劃：春綠品牌傳播工作室
+    </footer>
+
+</body>
+</html>
